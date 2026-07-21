@@ -446,6 +446,148 @@ var SKILLS=[{"icon": "🌐", "name": "Networking Basics", "level": "BEGINNER →
       ]}
     ]
   }
+,
+  {
+    "icon":"🖥️","name":"Hyper-V & RAID Storage","level":"HANDS-ON EXPERIENCE","pct":50,
+    "weeks":[
+      {"week":"Week 9 — Systech Class (Server Class Final)","color":"#06b6d4","topics":[
+        "Hyper-V — Microsoft built-in hypervisor (alternative to VMware)",
+        "Hyper-V Installation — Add Roles → Hyper-V on Windows Server 2025",
+        "Creating Virtual Machine in Hyper-V — Generation 1 and 2",
+        "Fixed Size VHD — disk space allocated upfront, better performance",
+        "Dynamic Expanding VHD — grows as data added, saves space",
+        "Differencing VHD — tracks changes from parent VHD, saves storage",
+        "Attach VHD to Virtual Machine — existing VHD connect pannuvom",
+        "Virtual Network Configuration — Internal, External, Private switch",
+        "Hyper-V Replica — VM copy to another host for disaster recovery",
+        "Nested VM — Hyper-V inside Hyper-V for test environments",
+        "Basic Disk vs Dynamic Disk — conversion and differences",
+        "Simple Volume — single disk, basic storage",
+        "Spanned Volume — multiple disks, single volume (no redundancy)",
+        "Striped Volume (RAID-0) — data split across disks, fast, no redundancy",
+        "Mirrored Volume (RAID-1) — exact copy on 2 disks, redundancy",
+        "RAID-5 — striping with parity, 3+ disks, best balance",
+        "Data Storage in RAID — parity calculation, fault tolerance"
+      ]}
+    ]
+  },
+  {
+    "icon":"🌐","name":"CCNA — Routing & Switching","level":"HANDS-ON EXPERIENCE","pct":30,
+    "weeks":[
+      {"week":"Week 10 — Systech CCNA Class","color":"#10b981","topics":[
+        "Router — Layer 3 device, connects different networks",
+        "Router Manufacturing Companies — Cisco, Juniper, HP, Huawei, MikroTik",
+        "Modular Router — WIC (WAN Interface Cards) add panna mudiyum, expandable",
+        "Non-Modular Router (Fixed) — ports fixed, cannot expand",
+        "Router Ports — Serial Port (WAN), FastEthernet (LAN), Console, Auxiliary",
+        "Power Switch and Power Card Connection",
+        "V.35 Cable — Serial WAN connection between routers",
+        "V.35 Smart Serial Cable — compact version of V.35",
+        "Console Port Cable — RJ45 to DB9, router configure panna",
+        "COM Port to USB Converter — modern laptop console connection",
+        "Network Infrastructure — Core, Distribution, Access layer design",
+        "Cisco Router models — 2811, 2821, 2800, 2900, 3800 (Enterprise)",
+        "Cisco 1921 — Ethernet model, small office/SOHO",
+        "Internal Components — Power Supply, Flash SIMM (IOS), Boot ROM, RAM DIMM, CPU",
+        "Router Boot Sequence — POST → Bootstrap → IOS load → Config load",
+        "Router Modes — User EXEC (>), Privileged EXEC (#), Global Config, Interface Config",
+        "Routed Protocols — IP (IPv4, IPv6) — carries data",
+        "Routing Protocols — RIP, OSPF, EIGRP — how routers learn paths",
+        "Dynamic Routing Protocols — auto-learn routes from neighbors",
+        "Static Routing — manually configure routes",
+        "FA0 — FastEthernet 0 (LAN interface)",
+        "S0 — Serial 0 (WAN interface)",
+        "DTE — Data Terminal Equipment (Router side)",
+        "DCE — Data Circuit Equipment (provides clock rate)",
+        "Router A (Trichy) — Router B (Coimbatore) — Router C (Chennai) lab",
+        "Enable Interface — no shutdown command",
+        "IP Assignment via HyperTerminal — console cable connection",
+        "Serial IP configuration — WAN link between routers",
+        "Static route configuration — ip route [network] [mask] [next-hop]",
+        "Ping test — end-to-end connectivity verified across 3 routers",
+        "File sharing across networks — Trichy to Coimbatore to Chennai",
+        "Remote access across routers — tested connectivity"
+      ]}
+    ]
+  }
+,
+  {
+    "icon":"🔀","name":"OSPF, PPP & WAN Protocols","level":"HANDS-ON EXPERIENCE","pct":35,
+    "weeks":[
+      {"week":"Week 12 — Systech CCNA Class","color":"#f59e0b","topics":[
+        "OSPF — Open Shortest Path First (Link State Protocol)",
+        "OSPF Point-to-Point — direct router to router link",
+        "OSPF Broadcast — multiple routers on same network segment",
+        "OSPF Priority — DR/BDR election (higher priority = DR)",
+        "OSPF Cost — Reference Bandwidth / Interface Bandwidth",
+        "Administrative Distance — trustworthiness of routing source",
+        "AD Values: Connected=0, Static=1, EIGRP=90, OSPF=110, RIP=120",
+        "Secondary IP — multiple IPs on single interface",
+        "WAN — Wide Area Network technologies",
+        "PPP — Point-to-Point Protocol for WAN links",
+        "PAP — Password Authentication Protocol (clear text, weak)",
+        "CHAP — Challenge Handshake Authentication Protocol (encrypted, strong)"
+      ]}
+    ]
+  },
+  {
+    "icon":"🔢","name":"IP Addressing & Subnetting","level":"HANDS-ON EXPERIENCE","pct":40,
+    "weeks":[
+      {"week":"Week 13 — Systech CCNA Class","color":"#8b5cf6","topics":[
+        "Broadband — ADSL (copper, up to 24Mbps) vs Fiber (optical, Gbps)",
+        "Private IP — used inside networks, not routable on internet",
+        "Class A Private: 10.0.0.0 to 10.255.255.255 (/8)",
+        "Class B Private: 172.16.0.0 to 172.31.255.255 (/12)",
+        "Class C Private: 192.168.0.0 to 192.168.255.255 (/16)",
+        "Public IP — routable on internet, assigned by ISP",
+        "Number Systems — Binary (base 2), Decimal (base 10), Hex (base 16)",
+        "Binary to Decimal conversion — 2-power chart method",
+        "Decimal to Binary conversion",
+        "2-Power Chart — 128,64,32,16,8,4,2,1",
+        "Hexadecimal-Decimal-Binary equivalents table",
+        "Subnetting — borrowing host bits for network",
+        "Subnet Mask — identifies network vs host portion",
+        "Higher Order Bit — leftmost bit in subnet",
+        "Major Network ID (MNID) — base network address",
+        "Network Address — first IP in subnet (unusable)",
+        "Broadcast Address — last IP in subnet (unusable)",
+        "Usable Hosts = 2^h - 2",
+        "VLSM — Variable Length Subnet Mask",
+        "VLSM — different subnet sizes for different needs",
+        "Subnetting problems — solved multiple questions"
+      ]}
+    ]
+  },
+  {
+    "icon":"🛡️","name":"ACL & IOS Management","level":"HANDS-ON EXPERIENCE","pct":35,
+    "weeks":[
+      {"week":"Week 14 — Systech CCNA Class","color":"#ef4444","topics":[
+        "ACL — Access Control List, traffic filtering on routers",
+        "Standard ACL (1-99) — filter by source IP only",
+        "Extended ACL (100-199) — filter by source, destination, port, protocol",
+        "Named ACL — use name instead of number, easier to manage",
+        "Time-based ACL — apply rules only during specific time periods",
+        "Wildcard Mask — inverse of subnet mask, 0=match 255=any",
+        "TCP — Transmission Control Protocol, connection-oriented, reliable",
+        "UDP — User Datagram Protocol, connectionless, fast",
+        "Reserved Ports — HTTP=80, HTTPS=443, FTP=21, SSH=22, DNS=53",
+        "SMTP=25, Telnet=23, ICMP=ping",
+        "HTTP — HyperText Transfer Protocol",
+        "FTP — File Transfer Protocol (Port 21 control, 20 data)",
+        "ICMP — Internet Control Message Protocol (ping, tracert)",
+        "Firewalls — packet filtering, stateful inspection",
+        "IIS — Internet Information Services install on Windows Server",
+        "FTP Features Install — configure FTP site on IIS",
+        "IOS — Internetwork Operating System (Cisco router OS)",
+        "Router Hardware — CPU, RAM, NVRAM, Flash, ROM, Console",
+        "IOS Backup — copy flash: tftp: (backup IOS to TFTP server)",
+        "Config Backup — copy running-config tftp:",
+        "Config Restore — copy tftp: running-config",
+        "IOS Restore — copy tftp: flash:",
+        "TFTP — Trivial File Transfer Protocol (lightweight, UDP 69)"
+      ]}
+    ]
+  }
 ];
 
 function showSkill(i){
@@ -832,6 +974,116 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal()
           <li>Configured logon/logoff scripts, folder redirection to server share</li>
           <li>Applied Auditing Policy — tracked login events and file access</li>
           <li>Configured Preferences with Item Level Targeting — applied to specific users only</li>
+        </ul>
+        <div class="project-links">
+          <a href="https://github.com/vengat2003/Vengatesan-cybersecurity-portfolio" target="_blank" class="project-link">&#9671; GitHub</a>
+          <a href="#learning" class="project-link green">&#9658; Done!</a>
+        </div>
+      </div>
+
+
+      <div class="project-card reveal" style="animation-delay:1.5s">
+        <div class="project-num">PROJECT_16</div>
+        <div class="project-title">Hyper-V Virtualization & RAID Storage Lab</div>
+        <div class="project-tags">
+          <span class="project-tag">Hyper-V</span>
+          <span class="project-tag">RAID</span>
+          <span class="project-tag">VHD</span>
+        </div>
+        <ul class="project-points">
+          <li>Installed Hyper-V role — created VMs with Fixed, Dynamic, Differencing VHDs</li>
+          <li>Configured Virtual Network — internal, external, private switch types</li>
+          <li>Set up Hyper-V Replica for disaster recovery between two hosts</li>
+          <li>Configured Nested VM — Hyper-V inside Hyper-V for lab testing</li>
+          <li>Implemented RAID-0 (Striped), RAID-1 (Mirrored), RAID-5 using Disk Management</li>
+        </ul>
+        <div class="project-links">
+          <a href="https://github.com/vengat2003/Vengatesan-cybersecurity-portfolio" target="_blank" class="proj-link">&#9671; GitHub</a>
+          <a href="#learning" class="proj-link green">&#9658; Done!</a>
+        </div>
+      </div>
+
+      <div class="project-card reveal" style="animation-delay:1.6s">
+        <div class="project-num">PROJECT_17</div>
+        <div class="project-title">CCNA Static Routing Lab — 3 Router Network</div>
+        <div class="project-tags">
+          <span class="project-tag">CCNA</span>
+          <span class="project-tag">Static Routing</span>
+          <span class="project-tag">Cisco</span>
+        </div>
+        <ul class="project-points">
+          <li>Configured 3 Cisco Routers — Router A (Trichy), Router B (Coimbatore), Router C (Chennai)</li>
+          <li>Assigned IP addresses via HyperTerminal — FastEthernet (FA0) and Serial (S0) interfaces</li>
+          <li>Configured DTE/DCE clock rate on serial links — enabled WAN connectivity</li>
+          <li>Implemented static routing — all 3 networks reachable, ping tested end-to-end</li>
+          <li>File sharing and remote access tested across Trichy–Coimbatore–Chennai network</li>
+        </ul>
+        <div class="project-links">
+          <a href="https://github.com/vengat2003/Vengatesan-cybersecurity-portfolio" target="_blank" class="proj-link">&#9671; GitHub</a>
+          <a href="#learning" class="proj-link green">&#9658; Done!</a>
+        </div>
+      </div>
+
+
+      <div class="project-card reveal" style="animation-delay:1.7s">
+        <div class="project-num">PROJECT_18</div>
+        <div class="project-title">OSPF, PPP & WAN Configuration Lab</div>
+        <div class="project-tags">
+          <span class="project-tag">OSPF</span>
+          <span class="project-tag">PPP</span>
+          <span class="project-tag">WAN</span>
+        </div>
+        <ul class="project-points">
+          <li>Configured OSPF — Point-to-Point and Broadcast network types</li>
+          <li>Set OSPF Priority for DR/BDR election — controlled which router becomes DR</li>
+          <li>Calculated OSPF Cost — 100Mbps / Interface bandwidth</li>
+          <li>Configured PPP Authentication — PAP (plain text) and CHAP (encrypted)</li>
+          <li>Assigned Secondary IP on single interface — multiple networks on one port</li>
+          <li>Compared Administrative Distance — OSPF(110), EIGRP(90), Static(1)</li>
+        </ul>
+        <div class="project-links">
+          <a href="https://github.com/vengat2003/Vengatesan-cybersecurity-portfolio" target="_blank" class="project-link">&#9671; GitHub</a>
+          <a href="#learning" class="project-link green">&#9658; Done!</a>
+        </div>
+      </div>
+
+      <div class="project-card reveal" style="animation-delay:1.8s">
+        <div class="project-num">PROJECT_19</div>
+        <div class="project-title">IP Addressing, Subnetting & VLSM Lab</div>
+        <div class="project-tags">
+          <span class="project-tag">Subnetting</span>
+          <span class="project-tag">VLSM</span>
+          <span class="project-tag">IP Addressing</span>
+        </div>
+        <ul class="project-points">
+          <li>Configured ADSL and Fiber broadband connections</li>
+          <li>Identified Private vs Public IP ranges — Class A, B, C</li>
+          <li>Converted Binary ↔ Decimal ↔ Hexadecimal — manual calculation</li>
+          <li>Solved subnetting problems — Network ID, Broadcast, Usable hosts</li>
+          <li>Implemented VLSM — Variable Length Subnet Mask for efficient IP usage</li>
+          <li>Calculated Higher Order Bits, Major Network ID, Subnet Mask values</li>
+        </ul>
+        <div class="project-links">
+          <a href="https://github.com/vengat2003/Vengatesan-cybersecurity-portfolio" target="_blank" class="project-link">&#9671; GitHub</a>
+          <a href="#learning" class="project-link green">&#9658; Done!</a>
+        </div>
+      </div>
+
+      <div class="project-card reveal" style="animation-delay:1.9s">
+        <div class="project-num">PROJECT_20</div>
+        <div class="project-title">ACL Security & IOS Backup Lab</div>
+        <div class="project-tags">
+          <span class="project-tag">ACL</span>
+          <span class="project-tag">IOS Backup</span>
+          <span class="project-tag">TFTP</span>
+        </div>
+        <ul class="project-points">
+          <li>Configured Standard ACL (1-99) — filtered traffic by source IP</li>
+          <li>Configured Extended ACL (100-199) — filtered by source, destination, port, protocol</li>
+          <li>Created Named ACL and Time-based ACL — schedule-based filtering</li>
+          <li>Applied Wildcard Masks — calculated and verified access rules</li>
+          <li>Installed IIS and FTP features on Windows Server — configured FTP site</li>
+          <li>Backed up IOS and config via TFTP — restored successfully</li>
         </ul>
         <div class="project-links">
           <a href="https://github.com/vengat2003/Vengatesan-cybersecurity-portfolio" target="_blank" class="project-link">&#9671; GitHub</a>
