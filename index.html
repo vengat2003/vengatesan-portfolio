@@ -588,6 +588,108 @@ var SKILLS=[{"icon": "🌐", "name": "Networking Basics", "level": "BEGINNER →
       ]}
     ]
   }
+,
+  {
+    "icon":"🌍","name":"IPv6 & Address Translation","level":"HANDS-ON EXPERIENCE","pct":40,
+    "weeks":[
+      {"week":"Week 15 — IPv6","color":"#06b6d4","topics":[
+        "IPv6 — 128-bit address, solves IPv4 exhaustion",
+        "IPv6 Advantages — larger address space, built-in security, auto-config",
+        "IPv6 Address Types — Unicast, Multicast, Anycast",
+        "IPv6 Static Routing — manual route configuration",
+        "IPv6 RIPng — RIP Next Generation for IPv6",
+        "IPv6 EIGRP — Enhanced IGRP for IPv6 networks",
+        "IPv6 OSPF — OSPFv3 for IPv6",
+        "IP Dual Stack — IPv4 and IPv6 running simultaneously",
+        "IPv6 Tunnel — IPv6 packets encapsulated in IPv4",
+        "SLAAC — Stateless Address Auto Configuration (no DHCP needed)"
+      ]},
+      {"week":"Week 16 — NAT & Address Translation","color":"#f59e0b","topics":[
+        "NAT — Network Address Translation",
+        "Static NAT — one private IP to one public IP (1:1)",
+        "Dynamic NAT — pool of public IPs assigned as needed",
+        "PAT — Port Address Translation (many to one)",
+        "Port Forwarding — map external port to internal device",
+        "Putty — SSH/Telnet client for remote router/server access",
+        "CCNA Theory — Cisco Network Academy Program",
+        "OSI Model — 7 layers detailed",
+        "OSI vs TCP/IP Reference Model comparison",
+        "MAC vs IP — Layer 2 vs Layer 3 addressing",
+        "Hub, Collision, CSMA/CD, CSMA/CA",
+        "Switch types, ASICS, Hub vs Switch",
+        "Router categories, Routing Table, Network Design Rules",
+        "DCE-DTE, Static/Dynamic Routing, IP Routing"
+      ]}
+    ]
+  },
+  {
+    "icon":"🔀","name":"VLAN, STP & Advanced Switching","level":"HANDS-ON EXPERIENCE","pct":40,
+    "weeks":[
+      {"week":"Week 17 — VLAN & VTP","color":"#8b5cf6","topics":[
+        "VLAN — Virtual Local Area Network",
+        "Shared Network problems — broadcast storms",
+        "LAN Segmentation — divide network logically",
+        "Layer 2 Switching — MAC address based forwarding",
+        "Layer 3 Switching — IP routing on switch",
+        "Multilayer Switching — both L2 and L3 functions",
+        "Switch Port Modes — Access (single VLAN) and Trunk (multiple VLANs)",
+        "VTP — VLAN Trunking Protocol, auto-sync VLANs",
+        "VTP Pruning — optimize trunk traffic",
+        "Graphical User Interface — switch web management"
+      ]},
+      {"week":"Week 18 — Inter-VLAN & Redundancy","color":"#10b981","topics":[
+        "Inter-VLAN Routing — Router on a Stick method",
+        "Inter-VLAN via Multilayer Switch",
+        "Routed Port — L3 port on multilayer switch",
+        "DHCP Configuration on multilayer switch",
+        "Redundancy in multilayer switched network",
+        "Supervisor Redundancy — backup supervisor module",
+        "HSRP — Hot Standby Router Protocol",
+        "HSRP Backup Role, ARP, Hello messages",
+        "HSRP Before/After Preempt",
+        "HSRP Interface Tracking",
+        "HSRP Authentication",
+        "VRRP — Virtual Router Redundancy Protocol",
+        "Load Balancing with HSRP and VRRP",
+        "GLBP — Gateway Load Balancing Protocol"
+      ]},
+      {"week":"Week 19 — STP & EtherChannel","color":"#ef4444","topics":[
+        "STP — Spanning Tree Protocol, prevents loops",
+        "STP Election — Root Bridge selection",
+        "BPDU — Bridge Protocol Data Unit",
+        "STP Port Status — Blocking, Listening, Learning, Forwarding",
+        "PVST — Per-VLAN Spanning Tree",
+        "Spanning Tree Toolkit",
+        "EtherChannel — Link Aggregation, combines multiple links",
+        "PAGP — Port Aggregation Protocol (Cisco proprietary)",
+        "LACP — Link Aggregation Control Protocol (IEEE standard)",
+        "EtherChannel Load Balancing",
+        "Private VLAN — isolated ports within same VLAN"
+      ]}
+    ]
+  },
+  {
+    "icon":"🗺️","name":"Advanced Routing & Frame Relay","level":"HANDS-ON EXPERIENCE","pct":35,
+    "weeks":[
+      {"week":"Week 20 — Advanced Routing","color":"#f43f5e","topics":[
+        "Static and Default Routing review",
+        "Distribute List — filter routes in/out of routing protocol",
+        "Route Map — conditional policy for routing",
+        "Policy Based Routing — route by policy not destination IP",
+        "Before and After Policy Based Routing comparison",
+        "DHCP Configuration advanced",
+        "Route Redistribution — share routes between protocols",
+        "OSPF ↔ EIGRP redistribution",
+        "Frame Relay — WAN technology",
+        "Virtual Circuit — PVC (Permanent) and SVC (Switched)",
+        "DLCI — Data Link Connection Identifier",
+        "Route Summarization — reduce routing table size",
+        "Auto Summary — automatic summarization",
+        "Manual Summary Route — manually configured",
+        "Route Summarization with EIGRP"
+      ]}
+    ]
+  }
 ];
 
 function showSkill(i){
@@ -1084,6 +1186,133 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal()
           <li>Applied Wildcard Masks — calculated and verified access rules</li>
           <li>Installed IIS and FTP features on Windows Server — configured FTP site</li>
           <li>Backed up IOS and config via TFTP — restored successfully</li>
+        </ul>
+        <div class="project-links">
+          <a href="https://github.com/vengat2003/Vengatesan-cybersecurity-portfolio" target="_blank" class="project-link">&#9671; GitHub</a>
+          <a href="#learning" class="project-link green">&#9658; Done!</a>
+        </div>
+      </div>
+
+
+      <div class="project-card reveal" style="animation-delay:2.0s">
+        <div class="project-num">PROJECT_21</div>
+        <div class="project-title">IPv6 Configuration & Routing Lab</div>
+        <div class="project-tags">
+          <span class="project-tag">IPv6</span>
+          <span class="project-tag">Dual Stack</span>
+          <span class="project-tag">SLAAC</span>
+        </div>
+        <ul class="project-points">
+          <li>Configured IPv6 addresses — Unicast, Multicast, Anycast types</li>
+          <li>Implemented IPv6 Static Routing, RIPng, EIGRP, OSPF</li>
+          <li>Configured IP Dual Stack — IPv4 and IPv6 running simultaneously</li>
+          <li>Set up IPv6 Tunnel — IPv6 packets inside IPv4 network</li>
+          <li>Configured SLAAC — Stateless Address Auto Configuration</li>
+        </ul>
+        <div class="project-links">
+          <a href="https://github.com/vengat2003/Vengatesan-cybersecurity-portfolio" target="_blank" class="project-link">&#9671; GitHub</a>
+          <a href="#learning" class="project-link green">&#9658; Done!</a>
+        </div>
+      </div>
+
+      <div class="project-card reveal" style="animation-delay:2.1s">
+        <div class="project-num">PROJECT_22</div>
+        <div class="project-title">NAT, PAT & Address Translation Lab</div>
+        <div class="project-tags">
+          <span class="project-tag">NAT</span>
+          <span class="project-tag">PAT</span>
+          <span class="project-tag">Port Forwarding</span>
+        </div>
+        <ul class="project-points">
+          <li>Configured Static NAT — one private to one public IP (1:1 mapping)</li>
+          <li>Configured Dynamic NAT — pool of public IPs assigned dynamically</li>
+          <li>Implemented PAT — many private IPs to one public IP (port-based)</li>
+          <li>Configured Port Forwarding — specific port to internal device</li>
+          <li>Used Putty — SSH/Telnet remote access to router/server</li>
+        </ul>
+        <div class="project-links">
+          <a href="https://github.com/vengat2003/Vengatesan-cybersecurity-portfolio" target="_blank" class="project-link">&#9671; GitHub</a>
+          <a href="#learning" class="project-link green">&#9658; Done!</a>
+        </div>
+      </div>
+
+      <div class="project-card reveal" style="animation-delay:2.2s">
+        <div class="project-num">PROJECT_23</div>
+        <div class="project-title">VLAN & VTP Configuration Lab</div>
+        <div class="project-tags">
+          <span class="project-tag">VLAN</span>
+          <span class="project-tag">VTP</span>
+          <span class="project-tag">Layer 3 Switching</span>
+        </div>
+        <ul class="project-points">
+          <li>Created VLANs — IT, HR, Finance departments logically separated</li>
+          <li>Configured Layer 2 and Layer 3 switching — Multilayer switch setup</li>
+          <li>Set up Switch Port Modes — Access and Trunk ports configured</li>
+          <li>Configured VTP — VLAN info auto-synced across all switches</li>
+          <li>Implemented VTP Pruning — optimized VLAN traffic across trunk links</li>
+        </ul>
+        <div class="project-links">
+          <a href="https://github.com/vengat2003/Vengatesan-cybersecurity-portfolio" target="_blank" class="project-link">&#9671; GitHub</a>
+          <a href="#learning" class="project-link green">&#9658; Done!</a>
+        </div>
+      </div>
+
+      <div class="project-card reveal" style="animation-delay:2.3s">
+        <div class="project-num">PROJECT_24</div>
+        <div class="project-title">Inter-VLAN Routing & HSRP Redundancy Lab</div>
+        <div class="project-tags">
+          <span class="project-tag">Inter-VLAN</span>
+          <span class="project-tag">HSRP</span>
+          <span class="project-tag">GLBP</span>
+        </div>
+        <ul class="project-points">
+          <li>Configured Inter-VLAN Routing — Router on a Stick method</li>
+          <li>Implemented Inter-VLAN via Multilayer Switch — Routed Port</li>
+          <li>Configured HSRP — Hot Standby Router Protocol for gateway redundancy</li>
+          <li>Set up HSRP Preempt, Interface Tracking, Authentication</li>
+          <li>Implemented VRRP and GLBP — Load balancing across multiple routers</li>
+        </ul>
+        <div class="project-links">
+          <a href="https://github.com/vengat2003/Vengatesan-cybersecurity-portfolio" target="_blank" class="project-link">&#9671; GitHub</a>
+          <a href="#learning" class="project-link green">&#9658; Done!</a>
+        </div>
+      </div>
+
+      <div class="project-card reveal" style="animation-delay:2.4s">
+        <div class="project-num">PROJECT_25</div>
+        <div class="project-title">STP, EtherChannel & Private VLAN Lab</div>
+        <div class="project-tags">
+          <span class="project-tag">STP</span>
+          <span class="project-tag">EtherChannel</span>
+          <span class="project-tag">PVST</span>
+        </div>
+        <ul class="project-points">
+          <li>Configured STP — Root Bridge election, BPDU, Port States</li>
+          <li>Implemented PVST — Per-VLAN Spanning Tree for optimized paths</li>
+          <li>Set up EtherChannel (Link Aggregation) — PAGP and LACP protocols</li>
+          <li>Configured EtherChannel Load Balancing across bundled links</li>
+          <li>Implemented Private VLAN — isolated ports within same VLAN</li>
+        </ul>
+        <div class="project-links">
+          <a href="https://github.com/vengat2003/Vengatesan-cybersecurity-portfolio" target="_blank" class="project-link">&#9671; GitHub</a>
+          <a href="#learning" class="project-link green">&#9658; Done!</a>
+        </div>
+      </div>
+
+      <div class="project-card reveal" style="animation-delay:2.5s">
+        <div class="project-num">PROJECT_26</div>
+        <div class="project-title">Advanced Routing — Policy, Redistribution & Frame Relay</div>
+        <div class="project-tags">
+          <span class="project-tag">Policy Routing</span>
+          <span class="project-tag">Redistribution</span>
+          <span class="project-tag">Frame Relay</span>
+        </div>
+        <ul class="project-points">
+          <li>Configured Policy Based Routing — traffic routed by policy not destination</li>
+          <li>Implemented Route Redistribution — OSPF ↔ EIGRP routes shared</li>
+          <li>Configured Frame Relay — PVC, SVC, DLCI virtual circuits</li>
+          <li>Route Summarization — Auto Summary and Manual Summary with EIGRP</li>
+          <li>Distribute List and Route Map — filtering and policy implementation</li>
         </ul>
         <div class="project-links">
           <a href="https://github.com/vengat2003/Vengatesan-cybersecurity-portfolio" target="_blank" class="project-link">&#9671; GitHub</a>
